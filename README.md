@@ -4,6 +4,8 @@ Aplicação Web simples construída com **Java e Spring Boot** que consome a API
 
 Este projeto foi desenvolvido como parte de um roteiro de estudos práticos para consolidar conceitos de desenvolvimento backend com Java, evoluindo de uma aplicação de console para uma aplicação web completa.
 
+**Veja a versão anterior (App de Console) [aqui](https://github.com/fer-oliveiraa/SistemaConsultaCep)!**
+
 
 ---
 
@@ -55,7 +57,7 @@ Este projeto foi fundamental para praticar:
 1.  Certifique-se de ter o **Java (JDK 21 ou superior)** instalado.
 2.  Clone este repositório:
     ```bash
-    git clone [https://github.com/](https://github.com/)[fer-oiveiraa]/ConsultaCepWeb.git
+    git clone https://github.com/fer-oliveiraa/ConsultaCepWeb.git
     ```
 3.  Navegue até a pasta do projeto:
     ```bash
